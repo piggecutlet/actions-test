@@ -13,7 +13,7 @@ jobs:
       - run: curl -s https://api.ipify.org
 
       - run: |
-          git clone https://codeberg.org/piggecutlet/bcedd.git "$RUNNER_TEMP/bcedd"
+          git clone https://github.com/piggecutlet/bcedd.git "$RUNNER_TEMP/bcedd"
           pip install "$RUNNER_TEMP/bcedd"
 
       - run: python -m bcedd -c jp kr en tw -o .
